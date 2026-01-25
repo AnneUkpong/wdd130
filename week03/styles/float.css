@@ -5,7 +5,10 @@ main {
     padding: 1rem;
     border: 1px solid rgb(0 0 0 / .1);
 }
-
+.hero-box {
+    width:150px;
+    margin:0 auto;
+}
 p {
     text-align: justify;
 }
