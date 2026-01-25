@@ -18,10 +18,16 @@
     align-items: center;
     justify-content: space-between;
     padding: 20px;
-    max-width: 150px;
+    width: 150px;
     margin:0 auto;
 }
 .yellow-box{
+    background: #f4c542;
+    position: relative;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
 width:150px;
 }
 .hero-box p{
